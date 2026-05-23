@@ -58,14 +58,14 @@ I work across the full stack — from React interfaces and REST APIs to process 
     <td>
       <img
         align="left"
-        src="https://github-stats-three-lemon.vercel.app/api?username=gabriellopessdev&theme=dark&hide_border=false&include_all_commits=true&count_private=true"
+        src="https://github-stats-three-lemon.vercel.app/api?username=gabriellopessdev&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&show_icons=true"
         alt="Github stats"
       />
     </td>
     <td>
       <img
         align="left"
-        src="https://github-stats-three-lemon.vercel.app/api/top-langs/?username=gabriellopessdev&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact"
+        src="https://github-stats-three-lemon.vercel.app/api/top-langs/?username=gabriellopessdev&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact"
         alt="Github stats"
       />
     </td>
@@ -73,7 +73,7 @@ I work across the full stack — from React interfaces and REST APIs to process 
       <br />
       <img
         align="left"
-        src="https://github-readme-streak-stats.herokuapp.com/?user=gabriellopessdev&theme=dark&hide_border=false"
+        src="https://github-readme-streak-stats.herokuapp.com/?user=gabriellopessdev&theme=merko&hide_border=false"
         alt="Github stats"
       />
     </td>
